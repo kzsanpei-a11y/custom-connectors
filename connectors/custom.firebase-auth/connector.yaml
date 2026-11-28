@@ -1,0 +1,5 @@
+id: "custom.firebase-auth"
+title: "Firebase Authentication"
+description: "Use Firebase Authentication through its registered API. This is its own credential group, separate from every other Google API."
+include_in_prompt: true
+require_auth: true

@@ -1,0 +1,5 @@
+id: "custom.youtube"
+title: "YouTube"
+description: "Use the YouTube Data API v3 through its registered API key."
+include_in_prompt: true
+require_auth: true
