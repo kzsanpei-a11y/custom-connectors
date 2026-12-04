@@ -8,6 +8,9 @@
 - custom.x-monitor — X.com 監視（X Developer API、読み取り専用）
 - custom.youtube — YouTube Data API v3
 - custom.firebase-auth — Firebase Authentication（独立モジュールとして設計）
+- custom.gbp — Googleビジネスプロフィール API（2026-12-02承認済み。接続は再検証中で、当面の運用は管理画面手順）（2026-12-05 追加）
+- custom.tokenlab — AMD TokenLab API（アカウント有効化は未完了）（2026-12-05 追加）
+- custom.x_thread — X（Twitter）の投稿・スレッド・記事の読み取り（ブラウザ不要、読み取り専用。通常モードのみ）（2026-12-05 追加）
 
 各コネクターの CONNECTOR.md と connector.yaml を connectors/ に収めた。ヘルパースクリプト（bin/）は当面ローカルに置き、リポジトリ登録の段階で扱いを決める。
 

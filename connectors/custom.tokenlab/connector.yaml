@@ -1,0 +1,8 @@
+id: custom.tokenlab
+title: AMD TokenLab
+description: AMD AI Developer Program の API（TokenLab）を介してAIモデルへのアクセスを提供するコネクター。
+include_in_prompt: false
+require_auth: true
+aliases:
+  - tokenlab
+  - amd_tokenlab

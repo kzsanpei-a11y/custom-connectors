@@ -1,0 +1,5 @@
+id: "custom.gbp"
+title: "Google Business Profile"
+description: "Use Google Business Profile through its registered API."
+include_in_prompt: false
+require_auth: true
